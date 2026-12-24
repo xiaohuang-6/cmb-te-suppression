@@ -1,0 +1,54 @@
+{
+  "schema": "pc-candidate-v1",
+  "problem_id": "PC-014506",
+  "title": "Temperature-polarization test of suppressed large-angle CMB correlations",
+  "status": "partially_resolved",
+  "contribution_type": "exact_quadratic_form_conditional_decomposition_and_synthetic_ensemble_audit",
+  "arithmetic": "exact_python_fractions_and_stdlib_math_zero_external_dependencies",
+  "analytical_results": {
+    "gram_matrix": "K_{l,l'}(y, lmax) = g_l(y) g_{l'}(y) dmu sum_{k=0}^{95} P_l(mu_k) P_{l'}(mu_k), dmu = 1/64 on [-1, 1/2]",
+    "conditional_expectation": "E[B | T] = rho^2 A + (tau^2 - rho^2) sum_{l=2}^{lmax} K_{l,l} T_l, tau^2 = 1 + sigma_n^2",
+    "unconditional_EA": "M_mean + 2 E[F]",
+    "unconditional_EB": "rho^2 M_mean + (tau^2 + rho^2) E[F]",
+    "exact_excess_identity": "E[B] - rho^2 E[A] = (1 + sigma_n^2 - rho^2) E[F]",
+    "suppression_inequality": "R_A < R_B(rho, sigma_n) < R_F for all |rho| < tau whenever R_F > R_A"
+  },
+  "results_audit": {
+    "files": ["results_0.json.gz", "results_1.json.gz", "results_2.json.gz", "results_3.json.gz"],
+    "rows_verified": 2048,
+    "all_skies": 2097152,
+    "cond_skies": 1157547,
+    "cond_fraction": 0.551961,
+    "cutoff_A": 0.07,
+    "lmax_range": [12, 32],
+    "quadrature_max_rel_err_M96_vs_M2048": 0.00378,
+    "moment_bound_errors": 0,
+    "cauchy_schwarz_errors": 0,
+    "strata": [
+      {"rho": 0.1, "noise": 0.0, "rms_zA": 1.0689, "rms_zB": 1.0110, "obs_excess": 0.027117, "th_excess": 0.027284, "z_excess": -2.049, "mean_corr": 0.3258, "p_cond": 0.55212, "ratio_A": 0.2712, "ratio_B": 0.5561},
+      {"rho": 0.1, "noise": 0.1, "rms_zA": 1.0401, "rms_zB": 1.1054, "obs_excess": 0.027508, "th_excess": 0.027559, "z_excess": -0.620, "mean_corr": 0.3257, "p_cond": 0.55147, "ratio_A": 0.2694, "ratio_B": 0.5534},
+      {"rho": 0.3, "noise": 0.0, "rms_zA": 0.9681, "rms_zB": 0.9540, "obs_excess": 0.025129, "th_excess": 0.025079, "z_excess": 0.478, "mean_corr": 0.4603, "p_cond": 0.55107, "ratio_A": 0.2689, "ratio_B": 0.4763},
+      {"rho": 0.3, "noise": 0.1, "rms_zA": 0.8908, "rms_zB": 0.9734, "obs_excess": 0.025326, "th_excess": 0.025355, "z_excess": -0.267, "mean_corr": 0.4557, "p_cond": 0.55099, "ratio_A": 0.2682, "ratio_B": 0.4771},
+      {"rho": 0.5, "noise": 0.0, "rms_zA": 1.0575, "rms_zB": 1.0204, "obs_excess": 0.020735, "th_excess": 0.020669, "z_excess": 0.505, "mean_corr": 0.6329, "p_cond": 0.55415, "ratio_A": 0.2694, "ratio_B": 0.3895},
+      {"rho": 0.5, "noise": 0.1, "rms_zA": 1.0679, "rms_zB": 0.9523, "obs_excess": 0.020939, "th_excess": 0.020945, "z_excess": -0.047, "mean_corr": 0.6313, "p_cond": 0.55307, "ratio_A": 0.2698, "ratio_B": 0.3896},
+      {"rho": 0.7, "noise": 0.0, "rms_zA": 0.9978, "rms_zB": 1.0776, "obs_excess": 0.014021, "th_excess": 0.014055, "z_excess": -0.248, "mean_corr": 0.7948, "p_cond": 0.55085, "ratio_A": 0.2699, "ratio_B": 0.3261},
+      {"rho": 0.7, "noise": 0.1, "rms_zA": 0.8391, "rms_zB": 0.9397, "obs_excess": 0.014221, "th_excess": 0.014331, "z_excess": -0.777, "mean_corr": 0.7927, "p_cond": 0.55198, "ratio_A": 0.2695, "ratio_B": 0.3275}
+    ],
+    "observational_claims": false
+  },
+  "verification": {
+    "command": "PYTHONDONTWRITEBYTECODE=1 sh verify.sh",
+    "check_output_sha256": "5661a1b00cca7609eac4152a26b5d77b1e5a6f994292d6efe672700737b08b9e",
+    "byte_identical_two_runs": true,
+    "tamper_tests_rejected": 12,
+    "tamper_tests_total": 12
+  },
+  "literature_references": [
+    "https://arxiv.org/abs/1303.4786",
+    "https://arxiv.org/abs/1906.02552",
+    "https://arxiv.org/abs/2012.00024",
+    "https://arxiv.org/abs/2507.19342",
+    "https://arxiv.org/abs/2508.16451",
+    "https://arxiv.org/abs/2604.20699"
+  ]
+}

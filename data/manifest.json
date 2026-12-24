@@ -1,0 +1,55 @@
+{
+  "schema": "pc-data-manifest-v1",
+  "problem_id": "PC-014506",
+  "compression": "gzip -9 -n (mtime=0, empty filename)",
+  "files": [
+    {
+      "source_name": "problem.json",
+      "archive_name": "problem.json.gz",
+      "raw_bytes": 3736,
+      "raw_sha256": "63917e85354c3a8fa7da9d48055a686fb91a7436fcbe73e1cbaf4e71fc564901",
+      "gz_bytes": 1649,
+      "gz_sha256": "ff6e87504a9efbb1a283a6b596dd2598ce7c3b5bf982ad15f8695a6515d87e65"
+    },
+    {
+      "source_name": "solve.cpp",
+      "archive_name": "solve.cpp.gz",
+      "raw_bytes": 4912,
+      "raw_sha256": "c3b3fc1de7338fb14dfcd5f911a567d219e1901b477321379383a47df6fc06e7",
+      "gz_bytes": 2242,
+      "gz_sha256": "0cc91c76964c66c6fc6e21821825bbe913057a975d3fd765d464727f953f202f"
+    },
+    {
+      "source_name": "results_0.json",
+      "archive_name": "results_0.json.gz",
+      "raw_bytes": 99577,
+      "raw_sha256": "94148baf7caa42fc3f180658c2317aca55f631df5ab62c1f50d11162e47a2f96",
+      "gz_bytes": 44998,
+      "gz_sha256": "96d5a3f9cabee3e42d2cdc5c0c4ad8aafb726e84b0ad39fce72ccf62878895d2"
+    },
+    {
+      "source_name": "results_1.json",
+      "archive_name": "results_1.json.gz",
+      "raw_bytes": 99413,
+      "raw_sha256": "e44dae5a5deac1acc8845c3c996eb1a5c1506011af461235e33fe3d30d8258f9",
+      "gz_bytes": 44862,
+      "gz_sha256": "d0496bef8f3fda269203d697ed1d111243a713dd5c64e6aa8b0b7e7dd1efa9ad"
+    },
+    {
+      "source_name": "results_2.json",
+      "archive_name": "results_2.json.gz",
+      "raw_bytes": 99349,
+      "raw_sha256": "6e24d35318cf45c0cf08289cedc3cd3e063244e4e899e20854ee8aca029231d9",
+      "gz_bytes": 44896,
+      "gz_sha256": "6f0aa63ffd1b691f5df0303bff5dd4d759a4524fe53d6f43065cb80bcec8b071"
+    },
+    {
+      "source_name": "results_3.json",
+      "archive_name": "results_3.json.gz",
+      "raw_bytes": 99257,
+      "raw_sha256": "4d4f39081e208f80267f4b1822f804129e5139cbde95fbed2ac1e848e4de7f2f",
+      "gz_bytes": 44905,
+      "gz_sha256": "0ea4133d43d7f2fc1805ecd8def375c5519ce046ecb49c7bb155492300a57848"
+    }
+  ]
+}
